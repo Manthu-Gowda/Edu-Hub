@@ -47,6 +47,7 @@ mongoose
     console.log('connected to MongoDB')
   })
   .catch((error) => {
+    console.log('idgdskg', process.env.MONGODB_ATLAS_URI)
     console.log('error connection to MongoDB:', error.message)
   })
 

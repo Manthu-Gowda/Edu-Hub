@@ -1,5 +1,5 @@
 const dbconfig = {
-    url : "mongodb://localhost:27017/EduHub" , 
+    url : "mongodb+srv://kmanthugowda:Manthu%40420@nodereactdemo.veoscsu.mongodb.net/" , 
     dbname : 'EduHub'
 }
 

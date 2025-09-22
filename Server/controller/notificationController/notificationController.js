@@ -4,10 +4,10 @@ const webpush = require("web-push");
 const mongoose = require('mongoose')
 
 
-const publicVapidKey="";
-const privateVapidKey="";
+const publicVapidKey="BBlZ6KwJDbUyBzkQUN4KtTsbWs_CBYnFlIkQ0lezbOAzEBL9-gHu2vCLRzC4RRd1FYaizOkP9HWdCr61NhumRzc";
+const privateVapidKey="jRjmxkC5aMMk0fGJYElUqhgWOGzPjAwQN-lrCvDZMLg";
 
-webpush.setVapidDetails("",publicVapidKey,privateVapidKey);
+webpush.setVapidDetails("mailto:eduadmin@yopmail.com", publicVapidKey, privateVapidKey);
 
 
 const createNotification = async (req, res) => {
